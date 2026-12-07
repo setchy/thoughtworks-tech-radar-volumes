@@ -207,8 +207,8 @@ importers:
         specifier: 18.0.10
         version: 18.0.10
       googleapis:
-        specifier: 190.0.0
-        version: 190.0.0
+        specifier: 191.0.0
+        version: 191.0.0
       lodash:
         specifier: 4.18.1
         version: 4.18.1
@@ -747,8 +747,8 @@ packages:
     resolution: {integrity: sha512-wtv/e7JYgmtpIPcSez2EFD/Wx49DPsRX2rj15D7hTwc7tDsP82dcwoX/I4+zE38mu6S9PcghizzzADLf+ZMunA==}
     engines: {node: '>=22'}
 
-  googleapis@190.0.0:
-    resolution: {integrity: sha512-/1dTKpv9epj6RPMsrlKdyNtby1flh+d39rCWYCU+6bY4RHgZUPYB+B9cRKYsBqqTWyfBkHum0NCthIWJROcUjw==}
+  googleapis@191.0.0:
+    resolution: {integrity: sha512-Zf0oyCPWJAk3x0BWamOnlwp5BVNIaE2BNlxq0M4wNgCy0F6YbPj+8cl6xc7EdFsf/SKmO52S9Juo9jNahAuI1Q==}
     engines: {node: '>=22.0.0'}
 
   gopd@1.2.0:
@@ -1489,7 +1489,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  googleapis@190.0.0:
+  googleapis@191.0.0:
     dependencies:
       google-auth-library: 11.3.4
       googleapis-common: 9.3.1
