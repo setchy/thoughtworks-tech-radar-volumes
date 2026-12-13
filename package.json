@@ -36,7 +36,7 @@
     "@biomejs/biome": "2.6.10",
     "@tsconfig/node26": "26.0.2",
     "@types/lodash": "4.17.28",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "cheerio": "1.2.0",
     "commander": "15.1.0",
     "dotenv": "18.0.10",
